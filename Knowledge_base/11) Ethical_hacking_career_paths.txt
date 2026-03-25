@@ -1,0 +1,13 @@
+Learning ethical hacking is a gradual process that builds knowledge step by step.
+
+Beginners start by understanding cybersecurity concepts, ethical responsibilities, and how systems work.
+
+As learners progress, they explore topics such as web security, network protection, and defensive security practices.
+
+Intermediate learning focuses on understanding risks, vulnerabilities, and how organizations detect and respond to security problems.
+
+Advanced learning emphasizes professional responsibility, secure system design, and ethical decision-making.
+
+Cybersecurity professionals must always follow legal and ethical guidelines when studying or testing systems.
+
+Responsible learning helps protect organizations, users, and the broader digital environment.

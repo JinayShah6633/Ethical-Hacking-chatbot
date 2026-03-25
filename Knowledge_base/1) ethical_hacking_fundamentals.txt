@@ -1,0 +1,11 @@
+Ethical hacking is the practice of studying computer systems, networks, and applications to identify security weaknesses so they can be fixed before they cause harm. The goal is not to damage systems but to improve their security and protect users.
+
+Ethical hackers always work with proper authorization. They follow legal and professional guidelines while examining systems and reporting security concerns. This is what separates ethical hacking from illegal or malicious hacking.
+
+Cybersecurity is important because modern society relies heavily on digital systems. Organizations store sensitive data, operate services online, and connect systems across networks. Weak security can expose information and disrupt important services.
+
+Ethical hacking focuses on understanding how systems work, where weaknesses can appear, and how protections can be improved. Security professionals use this knowledge to strengthen defenses and reduce risk.
+
+Learning ethical hacking is a gradual process. It begins with understanding security concepts and ethical responsibility. From there, learners explore how systems operate, how risks appear, and how defensive practices help protect digital environments.
+
+Ethical hacking ultimately supports a safer digital world by encouraging responsible security awareness and stronger system protection.

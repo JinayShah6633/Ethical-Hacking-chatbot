@@ -1,0 +1,16 @@
+Defensive security focuses on protecting systems rather than attacking them.
+
+Security teams work to prevent problems, detect unusual activity, and respond to potential incidents.
+
+Defensive practices include:
+
+• Monitoring systems for suspicious activity
+• Detecting potential threats early
+• Responding quickly to security incidents
+• Strengthening protections to reduce future risk
+
+Monitoring systems helps organizations understand what normal activity looks like. When unusual patterns appear, security teams can investigate and take action.
+
+Defensive security also focuses on improving system resilience so that services remain stable even when problems occur.
+
+Ethical hacking supports defensive security by identifying weaknesses responsibly and helping organizations improve their protective measures.

@@ -1,0 +1,19 @@
+Cybersecurity offers many career paths for people interested in protecting digital systems.
+
+Professionals in this field work to secure networks, applications, data, and infrastructure.
+
+Common cybersecurity roles include:
+
+• Security analyst
+• Ethical hacker or penetration tester
+• Security engineer
+• Incident response specialist
+• Security consultant
+
+Each role focuses on different aspects of protection, monitoring, and risk management.
+
+People entering cybersecurity often begin by learning foundational concepts such as networking, system security, and secure design practices.
+
+Continuous learning is important because technology and security challenges change rapidly.
+
+Ethical hacking is one of many roles within cybersecurity and focuses on identifying weaknesses responsibly so organizations can improve their security.

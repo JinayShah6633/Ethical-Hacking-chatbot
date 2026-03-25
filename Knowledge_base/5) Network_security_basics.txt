@@ -1,0 +1,18 @@
+Network security focuses on protecting information as it travels between computers, servers, and devices.
+
+Modern systems communicate constantly through networks. Data moves between applications, databases, and cloud services. Protecting this communication is important for maintaining privacy and reliability.
+
+Network security aims to ensure that information reaches the correct destination safely and without unauthorized access.
+
+Common network security ideas include:
+
+• Protecting data while it moves between systems
+• Monitoring network activity for unusual behavior
+• Controlling which devices can access the network
+• Separating sensitive systems from public access
+
+Monitoring is an important part of network protection. By observing network activity, organizations can detect unusual behavior and respond before problems grow.
+
+Ethical hacking studies network security concepts to understand how organizations protect digital communication and reduce risk.
+
+The goal is to strengthen security and maintain trust in connected systems.

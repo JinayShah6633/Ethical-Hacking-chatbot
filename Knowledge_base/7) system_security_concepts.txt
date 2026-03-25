@@ -1,0 +1,16 @@
+System security focuses on protecting operating systems and the resources they manage.
+
+Operating systems control how software, hardware, and users interact with a computer. Because they manage critical functions, securing these systems is very important.
+
+Key system security practices include:
+
+• Managing user permissions and access rights
+• Keeping operating systems updated with security patches
+• Protecting system configuration settings
+• Monitoring system activity for unusual behavior
+
+Access control is one of the most important parts of system security. It ensures that users can only access the resources they are authorized to use.
+
+Regular updates and patch management help fix known security issues and keep systems protected from potential problems.
+
+Ethical hacking studies system security to understand how operating systems are protected and how organizations maintain system stability and reliability.

@@ -1,0 +1,16 @@
+Cloud security focuses on protecting data, applications, and services that operate in cloud environments.
+
+Many organizations use cloud platforms to store data and run digital services. Because cloud systems are connected through the internet, strong security practices are important.
+
+Cloud security follows a concept called the shared responsibility model. This means that cloud providers protect the infrastructure, while organizations are responsible for securing their applications, data, and access controls.
+
+Common cloud security concerns include:
+
+• Misconfigured storage or services
+• Weak access controls
+• Improper data protection
+• Insufficient monitoring of system activity
+
+Organizations reduce these risks by managing permissions carefully, protecting sensitive information, and regularly reviewing system settings.
+
+Ethical hacking studies cloud security from a defensive perspective to help organizations understand potential weaknesses and improve protection.

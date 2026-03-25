@@ -1,0 +1,13 @@
+Security principles provide guidelines that help organizations design and maintain safe digital systems.
+
+One important principle is least privilege, which means users should only have access to the resources they need to perform their tasks.
+
+Another principle is defense in depth, where multiple layers of protection are used so that if one security control fails, others still protect the system.
+
+Security principles also emphasize careful system design, responsible access management, and continuous monitoring.
+
+These ideas help organizations reduce risk and build systems that remain secure even when new challenges appear.
+
+Ethical hacking studies these principles to understand how effective defenses are created and maintained.
+
+Strong security principles help protect systems, users, and sensitive data.

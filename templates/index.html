@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ethical Hacking Assistant</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #ECE5DD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.chat-container {
+    width: 420px;
+    height: 620px;
+    background: #ECE5DD;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+.chat-header {
+    background: #1F2C34;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #2a3942;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.avatar-placeholder {
+    font-size: 20px;
+}
+
+.header-info {
+    flex: 1;
+}
+
+.header-info .name {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.header-info .status {
+    color: #8696A0;
+    font-size: 12px;
+    margin-top: 1px;
+}
+
+.chat-box {
+    flex: 1;
+    padding: 12px 12px 8px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background-color: #ECE5DD;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c8b9a8' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.date-badge {
+    text-align: center;
+    margin: 8px 0;
+}
+
+.date-badge span {
+    background: #D9D0C8;
+    color: #6B7C85;
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.message-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2px;
+}
+
+.message {
+    padding: 8px 12px 6px;
+    border-radius: 8px;
+    max-width: 72%;
+    font-size: 14px;
+    line-height: 1.45;
+    position: relative;
+    word-wrap: break-word;
+}
+
+.user-wrapper {
+    align-items: flex-end;
+}
+
+.bot-wrapper {
+    align-items: flex-start;
+}
+
+.user {
+    background: #D9FDD3;
+    color: #111B21;
+    border-top-right-radius: 2px;
+}
+
+.bot {
+    background: #ffffff;
+    color: #111B21;
+    border-top-left-radius: 2px;
+}
+
+.message-time {
+    font-size: 10px;
+    color: #8696A0;
+    margin-top: 2px;
+    padding: 0 4px;
+}
+
+.user-wrapper .message-time {
+    text-align: right;
+}
+
+.tick {
+    color: #53BDEB;
+    font-size: 11px;
+    margin-left: 3px;
+}
+
+.bot-name {
+    font-size: 12px;
+    color: #06CF9C;
+    font-weight: 600;
+    margin-bottom: 2px;
+    padding-left: 2px;
+}
+
+.suggestion-container {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.suggestion-container button {
+    background: #ffffff;
+    color: #008069;
+    border: 1px solid #c8e6c9;
+    padding: 5px 11px;
+    border-radius: 16px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.15s;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.suggestion-container button:hover {
+    background: #e8f5e9;
+}
+
+.chat-input-area {
+    background: #c3c3c5;
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.chat-input-area input {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 24px;
+    border: none;
+    outline: none;
+    background: #ffffff;
+    color: #111B21;
+    font-size: 14px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.chat-input-area input::placeholder {
+    color: #8696A0;
+}
+
+.send-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #008069;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+    flex-shrink: 0;
+}
+
+.send-btn:hover {
+    background: #00694f;
+}
+
+.chat-box::-webkit-scrollbar { width: 5px; }
+.chat-box::-webkit-scrollbar-thumb { background: #C1B5A8; border-radius: 10px; }
+
+.typing-dots {
+    display: flex;
+    gap: 3px;
+    align-items: center;
+    padding: 4px 2px;
+}
+
+.typing-dots span {
+    width: 6px;
+    height: 6px;
+    background: #8696A0;
+    border-radius: 50%;
+    animation: bounce 1.2s infinite;
+}
+
+.typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+.typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes bounce {
+    0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+    40% { transform: scale(1); opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+<div class="chat-container">
+    <div class="chat-header">
+        <div class="avatar">
+            <span class="avatar-placeholder">🤖</span>
+        </div>
+        <div class="header-info">
+            <div class="name">Ethical Hacking Assistant</div>
+            <div class="status">Your guide to cybersecurity — learn ethically, stay safe. 🛡️</div>
+        </div>
+
+    </div>
+
+    <div id="chatBox" class="chat-box">
+        <div class="date-badge"><span>Today</span></div>
+    </div>
+
+    <div class="chat-input-area">
+        <input type="text" id="userinput" placeholder="Type your message..." />
+        <button class="send-btn" onclick="sendMessage()">➤</button>
+    </div>
+
+</div>
+
+<script>
+function getTime() {
+    const now = new Date();
+    return now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+}
+
+function appendUserMessage(text) {
+    const chatBox = document.getElementById("chatBox");
+    const wrapper = document.createElement("div");
+    wrapper.className = "message-wrapper user-wrapper";
+    wrapper.innerHTML = `
+        <div class="message user">${text}</div>
+        <div class="message-time">${getTime()}</div>
+    `;
+    chatBox.appendChild(wrapper);
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+function appendTyping() {
+    const chatBox = document.getElementById("chatBox");
+    const wrapper = document.createElement("div");
+    wrapper.className = "message-wrapper bot-wrapper";
+    wrapper.id = "typingWrapper";
+    wrapper.innerHTML = `
+        <div class="bot-name">EH Assistant</div>
+        <div class="message bot">
+            <div class="typing-dots"><span></span><span></span><span></span></div>
+        </div>
+    `;
+    chatBox.appendChild(wrapper);
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+function removeTyping() {
+    const el = document.getElementById("typingWrapper");
+    if (el) el.remove();
+}
+
+function appendBotMessage(text, suggestions) {
+    const chatBox = document.getElementById("chatBox");
+    const wrapper = document.createElement("div");
+    wrapper.className = "message-wrapper bot-wrapper";
+
+    let formatted = text
+        .replace(/\n/g, "<br>")
+        .replace(/•/g, "👉");
+
+    let suggHTML = "";
+    if (suggestions && suggestions.length > 0) {
+        suggHTML = `<div class="suggestion-container">` +
+            suggestions.map(s => `<button onclick="quick('${s.replace(/'/g, "\\'")}')">${s}</button>`).join("") +
+            `</div>`;
+    }
+
+    wrapper.innerHTML = `
+        <div class="bot-name">EH Assistant</div>
+        <div class="message bot">
+            <div>${formatted}</div>
+            ${suggHTML}
+        </div>
+        <div class="message-time">${getTime()}</div>
+    `;
+
+    chatBox.appendChild(wrapper);
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+async function sendMessage() {
+    const input = document.getElementById("userinput");
+    const message = input.value.trim();
+    if (!message) return;
+
+    input.value = "";
+    appendUserMessage(message);
+    appendTyping();
+
+    try {
+        const res = await fetch("/chat", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ message })
+        });
+
+        const data = await res.json();
+        removeTyping();
+        appendBotMessage(data.reply, data.suggestions);
+    } catch (err) {
+        removeTyping();
+        appendBotMessage("Sorry, something went wrong. Please try again.", []);
+    }
+}
+
+function quick(text) {
+    document.getElementById("userinput").value = text;
+    sendMessage();
+}
+
+document.getElementById("userinput").addEventListener("keypress", function(e) {
+    if (e.key === "Enter") sendMessage();
+});
+</script>
+
+</body>
+</html>

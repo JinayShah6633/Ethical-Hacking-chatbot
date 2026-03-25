@@ -1,0 +1,18 @@
+Common web security risks are problems that can make websites or online services unsafe if they are not properly designed or managed.
+
+Most security risks are not caused by complex attacks but by simple mistakes or missing protections during development or system configuration.
+
+Some common risks include:
+
+• Weak login or authentication mechanisms
+• Improper handling of user input
+• Outdated software components
+• Incorrect security settings
+
+When these issues exist, they can expose sensitive information or allow unintended access to parts of the system.
+
+Understanding these risks helps organizations improve their defenses and reduce potential security problems.
+
+Ethical hacking examines these risks from a defensive perspective. Security professionals analyze systems to identify weaknesses responsibly and recommend improvements that strengthen protection.
+
+The focus is always on awareness, prevention, and responsible security improvement.

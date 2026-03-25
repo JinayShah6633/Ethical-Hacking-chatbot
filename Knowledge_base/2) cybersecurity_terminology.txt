@@ -1,0 +1,15 @@
+Cybersecurity uses several important terms that help describe how digital systems are protected and how risks are understood.
+
+A vulnerability is a weakness or flaw in a system that could potentially lead to security problems if it is not addressed.
+
+A threat is anything that could take advantage of a vulnerability and cause harm to a system or organization.
+
+Risk describes the likelihood and potential impact of a threat affecting a system.
+
+The attack surface refers to all the possible entry points where a system could be exposed to security problems.
+
+Defense in depth is a strategy that uses multiple layers of protection. If one defense fails, other security controls continue to protect the system.
+
+These concepts help security professionals understand how digital environments can be protected. Instead of focusing on attacks, cybersecurity focuses on identifying weaknesses early and strengthening systems before problems occur.
+
+Understanding these basic terms helps learners build a strong foundation for studying cybersecurity and ethical hacking.

@@ -1,0 +1,13 @@
+Responsible learning is an important part of studying cybersecurity and ethical hacking.
+
+Security knowledge must always be used in legal and ethical ways.
+
+Learners should practice using approved learning platforms and controlled environments designed for cybersecurity education.
+
+Testing or exploring real systems without permission is illegal and violates ethical principles.
+
+Security professionals also respect privacy and handle sensitive information responsibly.
+
+When security issues are discovered, they should be reported through responsible disclosure so that organizations can fix the problem safely.
+
+Responsible learning ensures that cybersecurity knowledge strengthens protection rather than causing harm.

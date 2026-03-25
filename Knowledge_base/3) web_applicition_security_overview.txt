@@ -1,0 +1,17 @@
+Web application security focuses on protecting websites and online services from risks that could expose data or system functionality.
+
+Modern applications handle sensitive information such as user accounts, personal data, and financial transactions. Because of this, web security is an important part of cybersecurity.
+
+Security risks often appear due to design mistakes, poor configuration, or missing protections rather than complex attacks. These issues may allow unauthorized access or expose sensitive information.
+
+Web security practices focus on preventing these problems through careful design and responsible development.
+
+Important protection practices include:
+
+• Secure authentication and access control
+• Safe handling of user input
+• Regular software updates
+• Monitoring system activity
+• Limiting access to sensitive functions
+
+Ethical hacking studies web security to understand how these protections work and how systems can be improved. The goal is always to strengthen defenses and protect users rather than exploit weaknesses.
