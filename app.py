@@ -69,7 +69,7 @@ def chat():
 
         # --- Thanks ---
         thanks = ["thank you", "thanks", "thank u", "thx", "tysm", "ty"]
-        if any(t in user_message for t in thanks):
+        if any(re.search(rf"\b{re.escape(t)}\b", user_message) for t in thanks):
             return jsonify({
                 "reply": "You're welcome! Feel free to ask anything about cybersecurity anytime.",
                 "suggestions": [
